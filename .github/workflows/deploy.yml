@@ -36,6 +36,9 @@ jobs:
           # GitHub Repository Secret에서 가져온 값으로 빌드 시 환경변수 주입
           VITE_GOOGLE_SCRIPT_URL: ${{ secrets.VITE_GOOGLE_SCRIPT_URL }}
 
+      - name: Create .nojekyll
+        run: touch dist/.nojekyll
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
